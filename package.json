@@ -46,7 +46,7 @@
     "@tauri-apps/api": "2.12.5",
     "@tauri-apps/plugin-dialog": "2.8.4",
     "@tauri-apps/plugin-log": "2.10.2",
-    "material-symbols": "0.49.0"
+    "material-symbols": "0.50.0"
   },
   "devDependencies": {
     "@commitlint/cli": "21.2.4",
