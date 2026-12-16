@@ -62,7 +62,7 @@ jobs:
     # without RADIODIODJ_TEST_HUB, which is how a local run behaves.
     services:
       postgres:
-        image: postgres:18-alpine@sha256:b6972e1115a4ff8eba5d7f7d19184926d1e16d7d1136ae1e1a7ebf286da0f015
+        image: postgres:18-alpine@sha256:87009bc01b161292f16a51068cd9513d328976f61ce71975f9eb3ecb9b7961d4
         env:
           POSTGRES_PASSWORD: hub
         ports:
